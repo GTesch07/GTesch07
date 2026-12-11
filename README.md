@@ -79,8 +79,8 @@ Sou profissional de TI com experiência em **suporte**, em transição para **Cl
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=GTesch07&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GTesch07&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+<img height="195" src="assets/stats.svg" alt="Estatísticas do GitHub" />
+<img height="195" src="assets/languages.svg" alt="Linguagens mais usadas" />
 
 </div>
 

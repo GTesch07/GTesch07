@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img">
+  <rect width="495" height="195" rx="12" fill="#1a1b27"/>
+  <rect width="495" height="195" rx="12" fill="none" stroke="#2f354d"/>
+  <text x="28" y="42" font-family="Segoe UI, Ubuntu, sans-serif" font-size="19" font-weight="700" fill="#70a5fd">GitHub em números</text>
+  <text x="28" y="82" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#a9b1d6">📦  Repositórios públicos</text>
+  <text x="467" y="82" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">67</text>
+  <text x="28" y="112" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#a9b1d6">👥  Seguidores</text>
+  <text x="467" y="112" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">13</text>
+  <text x="28" y="142" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#a9b1d6">➡️  Seguindo</text>
+  <text x="467" y="142" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">10</text>
+  <text x="28" y="172" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#a9b1d6">☁️  Certificações AWS</text>
+  <text x="467" y="172" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">2</text>
+
+</svg>

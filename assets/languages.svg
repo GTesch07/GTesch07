@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img">
+  <rect width="495" height="195" rx="12" fill="#1a1b27"/>
+  <rect width="495" height="195" rx="12" fill="none" stroke="#2f354d"/>
+  <text x="28" y="42" font-family="Segoe UI, Ubuntu, sans-serif" font-size="19" font-weight="700" fill="#70a5fd">Linguagens mais usadas</text>
+  <text x="28" y="66" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#7f89b3">Repositórios públicos por linguagem principal</text>
+  <text x="28" y="96" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">Java</text>
+  <rect x="125" y="85" width="300" height="9" rx="4.5" fill="#2f354d"/>
+  <rect x="125" y="85" width="201" height="9" rx="4.5" fill="#b07219"/>
+  <text x="467" y="96" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">67%</text>
+  <text x="28" y="113" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">HTML</text>
+  <rect x="125" y="102" width="300" height="9" rx="4.5" fill="#2f354d"/>
+  <rect x="125" y="102" width="39" height="9" rx="4.5" fill="#e34c26"/>
+  <text x="467" y="113" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">13%</text>
+  <text x="28" y="130" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">CSS</text>
+  <rect x="125" y="119" width="300" height="9" rx="4.5" fill="#2f354d"/>
+  <rect x="125" y="119" width="21" height="9" rx="4.5" fill="#563d7c"/>
+  <text x="467" y="130" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">7%</text>
+  <text x="28" y="147" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">JavaScript</text>
+  <rect x="125" y="136" width="300" height="9" rx="4.5" fill="#2f354d"/>
+  <rect x="125" y="136" width="12" height="9" rx="4.5" fill="#f1e05a"/>
+  <text x="467" y="147" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">4%</text>
+  <text x="28" y="164" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">Kotlin</text>
+  <rect x="125" y="153" width="300" height="9" rx="4.5" fill="#2f354d"/>
+  <rect x="125" y="153" width="12" height="9" rx="4.5" fill="#A97BFF"/>
+  <text x="467" y="164" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">4%</text>
+  <text x="28" y="181" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#a9b1d6">Python</text>
+  <rect x="125" y="170" width="300" height="9" rx="4.5" fill="#2f354d"/>
+  <rect x="125" y="170" width="8" height="9" rx="4.5" fill="#3572A5"/>
+  <text x="467" y="181" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">2%</text>
+
+</svg>
