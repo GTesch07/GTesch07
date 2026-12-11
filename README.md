@@ -39,7 +39,6 @@ Sou profissional de TI com experiência em **suporte**, em transição para **Cl
 
 <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Cloud Practitioner" />
 <img src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified AI Practitioner" />
-<img src="https://img.shields.io/badge/Cisco-CCNA_ENSA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA ENSA" />
 
 </div>
 
